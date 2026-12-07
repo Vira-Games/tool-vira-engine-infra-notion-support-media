@@ -70,7 +70,7 @@
           "Name": "Sandwich Run: Pile Ingredients"
         },
         "created_time": "2026-10-27T12:51:00.000Z",
-        "last_edited_time": "2026-10-27T12:54:00.000Z",
+        "last_edited_time": "2026-12-02T16:39:00.000Z",
         "url": "https://app.notion.com/p/Sandwich-Run-Pile-Ingredients-4069748bc8c281f5932bec450343339c",
         "children": {
           "Sandwich_Run__Pile_Ingredients_ProductCatalog": {
@@ -476,7 +476,7 @@
               "Last edited time": {
                 "id": "Dj%3Fm",
                 "type": "last_edited_time",
-                "last_edited_time": "2026-11-30T11:13:00.000Z"
+                "last_edited_time": "2026-12-07T11:13:00.000Z"
               },
               "Project Link": {
                 "id": "DjJJ",
@@ -684,7 +684,7 @@
               },
               "Interstitial Key": "",
               "BB Game ID (iOS)": "",
-              "Team ": "AMZ Direction (Growth)",
+              "Team ": "AMZ Direction",
               "Date Art Start": {
                 "id": "Pc%5DV",
                 "type": "date",
@@ -1425,7 +1425,7 @@
               "Need a new Video?": false
             },
             "created_time": "2026-10-27T12:50:00.000Z",
-            "last_edited_time": "2026-11-30T11:13:00.000Z",
+            "last_edited_time": "2026-12-07T11:13:00.000Z",
             "url": "https://app.notion.com/p/snngrdz-Sandwich-Run-Pile-Ingredients-53e9748bc8c2823c8598019978bba792"
           },
           "Page_0a39748b-c8c2-83d2-8bc1-01c226f5812a": {
@@ -1451,7 +1451,7 @@
               "Dev Unique Days": {
                 "id": "%3ArkJ",
                 "type": "number",
-                "number": null
+                "number": 0.3
               },
               "Installs US": {
                 "id": "%3Au%7BN",
@@ -1475,7 +1475,7 @@
                 "type": "formula",
                 "formula": {
                   "type": "number",
-                  "number": null
+                  "number": 1
                 }
               },
               "ASIN": "",
@@ -1484,7 +1484,7 @@
                 "type": "formula",
                 "formula": {
                   "type": "string",
-                  "string": "⚠️ ViraToolKit version\n⚠️ Date Team Start\n⚠️ Date Team Finish"
+                  "string": ""
                 }
               },
               "New promo link": {
@@ -1500,7 +1500,7 @@
               "Art Unique Days": {
                 "id": "%3EAsC",
                 "type": "number",
-                "number": 1
+                "number": null
               },
               "Clone": null,
               "Days in Dev -> Release (Notion)": {
@@ -1536,14 +1536,21 @@
                 "url": "https://hq1.appsflyer.com/dashboard/events/com.vira.run.sandwich-Amazon"
               },
               "Long Description": "",
-              "QA Task Status": "",
+              "QA Task Status": {
+                "type": "status",
+                "status": {
+                  "id": "Cl{b",
+                  "name": "Waiting fix",
+                  "color": "yellow"
+                }
+              },
               "BB SDK Key (Android)": "",
               "Days in Dev -> Release": {
                 "id": "%40gmG",
                 "type": "formula",
                 "formula": {
                   "type": "number",
-                  "number": null
+                  "number": 4
                 }
               },
               "Icon Promo Request": false,
@@ -1588,7 +1595,7 @@
                 "type": "formula",
                 "formula": {
                   "type": "number",
-                  "number": null
+                  "number": 0
                 }
               },
               "Sum SP": "",
@@ -1643,12 +1650,16 @@
               "Date Dev Start": {
                 "id": "Data",
                 "type": "date",
-                "date": null
+                "date": {
+                  "start": "2026-12-02",
+                  "end": null,
+                  "time_zone": null
+                }
               },
               "Last edited time": {
                 "id": "Dj%3Fm",
                 "type": "last_edited_time",
-                "last_edited_time": "2026-12-02T14:39:00.000Z"
+                "last_edited_time": "2026-12-07T11:13:00.000Z"
               },
               "Project Link": {
                 "id": "DjJJ",
@@ -1683,7 +1694,7 @@
               "Days Off Dev Release": {
                 "id": "F%3D%5DY",
                 "type": "number",
-                "number": null
+                "number": 0
               },
               "GD": {
                 "id": "FHAP",
@@ -1713,7 +1724,10 @@
                 "type": "url",
                 "url": null
               },
-              "QA Task File": "",
+              "QA Task File": {
+                "type": "files",
+                "files": []
+              },
               "Task from Growth": [],
               "ASO Name & Description": null,
               "External\\internal": "",
@@ -1745,7 +1759,7 @@
               "Days Off Dev": {
                 "id": "Ia%5BC",
                 "type": "number",
-                "number": null
+                "number": 0
               },
               "CreateTKSettings": null,
               "Subscription JSON": [],
@@ -1853,7 +1867,7 @@
               },
               "Interstitial Key": "",
               "BB Game ID (iOS)": "",
-              "Team ": "AMZ Direction (Growth)",
+              "Team ": "AMZ Direction",
               "Date Art Start": {
                 "id": "Pc%5DV",
                 "type": "date",
@@ -1882,7 +1896,9 @@
                 "type": "number",
                 "number": null
               },
-              "QA | Tasks": [],
+              "QA | Tasks": [
+                "42a9748b-c8c2-815b-8448-f0dd1a9ca96b"
+              ],
               "Fullsreen Banner Promo Request": false,
               "📽️ Creatives Team Tasks": [
                 "20d9748b-c8c2-801d-b1de-ed0bcbebde25"
@@ -1973,7 +1989,7 @@
                 "type": "number",
                 "number": null
               },
-              "Task Create Info": "",
+              "Task Create Info": "✅ QA Task - Successfully Created!",
               "GDD Doc": "",
               "Status Log": "2026-12-02 BACKLOG",
               "Full Pack Amz": null,
@@ -1982,7 +1998,7 @@
                 "type": "formula",
                 "formula": {
                   "type": "string",
-                  "string": "⚠️ ViraToolKit version\n⚠️ Date Team Start\n⚠️ Date Team Finish\n⚠️ Quarter"
+                  "string": "⚠️ Quarter"
                 }
               },
               "[Screenshots]": null,
@@ -1996,7 +2012,11 @@
               "Date Team Finish": {
                 "id": "%5B%5E%3AX",
                 "type": "date",
-                "date": null
+                "date": {
+                  "start": "2026-12-02",
+                  "end": null,
+                  "time_zone": null
+                }
               },
               "IPM STATIC": {
                 "id": "%5Bagu",
@@ -2009,7 +2029,7 @@
                 "type": "formula",
                 "formula": {
                   "type": "number",
-                  "number": null
+                  "number": 4
                 }
               },
               "Groups": [],
@@ -2191,7 +2211,7 @@
                 "number": null
               },
               "Vaveda_secret": "HYJVxYGzkbP29xZTLua7OjYNprSBixqE",
-              "ViraToolKit version": "",
+              "ViraToolKit version": "2.1.0",
               "Priority": "",
               "App ID(iOS)": "",
               "Int&Port Epics": [],
@@ -2227,7 +2247,11 @@
               "Date Dev Finish": {
                 "id": "o%3B%3EM",
                 "type": "date",
-                "date": null
+                "date": {
+                  "start": "2026-12-02",
+                  "end": null,
+                  "time_zone": null
+                }
               },
               "AF Key": "c5Lyueqt3HREQyHzEAiE9M",
               "Goals": "",
@@ -2237,7 +2261,22 @@
                 "number": null
               },
               "Firebase JSON": [],
-              "QA": "",
+              "QA": {
+                "type": "people",
+                "people": [
+                  {
+                    "object": "user",
+                    "id": "b88c594a-289f-42a7-9488-02f373fce103",
+                    "name": "Lizaveta Potsiah",
+                    "avatar_url": "https://s3-us-west-2.amazonaws.com/public.notion-static.com/08b30f3f-c4a5-41a9-926a-158657e9a8b6/IMG_20260129_104151.jpg",
+                    "type": "person",
+                    "person": {
+                      "email": "lizaveta.potsiah@vira.games",
+                      "email_verified": true
+                    }
+                  }
+                ]
+              },
               "Hypothesys": [],
               "AMZ appId": "",
               "Opt-In": {
@@ -2252,14 +2291,11 @@
                 "type": "last_edited_by",
                 "last_edited_by": {
                   "object": "user",
-                  "id": "29cd872b-594c-815b-9c2f-000273f33979",
-                  "name": "Ivan Baryshevskyi",
-                  "avatar_url": "https://lh3.googleusercontent.com/a/ACg8ocLtWb3GtuytBCdkOqwPyT_azoc5_-FhfALTY-iDe7y3l9Ax0A=s100",
-                  "type": "person",
-                  "person": {
-                    "email": "ivan.baryshevskyi@vira.games",
-                    "email_verified": true
-                  }
+                  "id": "d2a40019-35c7-4f1d-ba7d-60b6e69156cf",
+                  "name": "Vira Games Bot",
+                  "avatar_url": "https://s3-us-west-2.amazonaws.com/public.notion-static.com/fd380fc7-4a92-46e4-a41a-6ad344658455/769f4190-9660-4651-b591-23baedfed961png.png",
+                  "type": "bot",
+                  "bot": {}
                 }
               },
               "Tableau Game Name": "",
@@ -2283,7 +2319,11 @@
               "Date Team Start": {
                 "id": "rKeG",
                 "type": "date",
-                "date": null
+                "date": {
+                  "start": "2026-12-02",
+                  "end": null,
+                  "time_zone": null
+                }
               },
               "Created by": {
                 "id": "r%5BBI",
@@ -2401,7 +2441,14 @@
                 "type": "people",
                 "people": []
               },
-              "Testing Start Date Rollup": "",
+              "Testing Start Date Rollup": {
+                "type": "date",
+                "date": {
+                  "start": "2026-12-07T13:50:00.000+02:00",
+                  "end": null,
+                  "time_zone": null
+                }
+              },
               " GA Secret Key": "",
               "Collect Period": "",
               "Task Tracker Link": {
@@ -2459,7 +2506,7 @@
               "Days Off Dev Work": {
                 "id": "%7Dcb%5B",
                 "type": "number",
-                "number": null
+                "number": 0
               },
               "Sub-item": [],
               "Date Art Finish": {
@@ -2539,7 +2586,7 @@
               "Need a new Video?": false
             },
             "created_time": "2026-12-02T07:56:00.000Z",
-            "last_edited_time": "2026-12-02T14:39:00.000Z",
+            "last_edited_time": "2026-12-07T11:13:00.000Z",
             "url": "https://app.notion.com/p/snngrdz-Sandwich-Run-Pile-Ingredients-0a39748bc8c283d28bc101c226f5812a"
           }
         }
