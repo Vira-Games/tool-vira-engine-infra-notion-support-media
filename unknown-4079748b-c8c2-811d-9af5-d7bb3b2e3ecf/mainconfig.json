@@ -40,7 +40,7 @@
             "type": "formula",
             "formula": {
               "type": "string",
-              "string": "1.3.11"
+              "string": "1.3.10"
             }
           },
           "Subscription Settings": [
@@ -62,7 +62,7 @@
             "type": "formula",
             "formula": {
               "type": "string",
-              "string": "29"
+              "string": "28"
             }
           },
           "ProjectKey": "4079748b-c8c2-811d-9af5-d7bb3b2e3ecf",
@@ -70,7 +70,7 @@
           "Name": "Snake Rush: Clash Battle 3D [TV]"
         },
         "created_time": "2026-10-28T08:50:00.000Z",
-        "last_edited_time": "2026-10-28T08:52:00.000Z",
+        "last_edited_time": "2026-12-02T08:08:00.000Z",
         "url": "https://app.notion.com/p/Snake-Rush-Clash-Battle-3D-TV-4079748bc8c2811d9af5d7bb3b2e3ecf",
         "children": {
           "Snake_Rush__Clash_Battle_3D__TV__ProductCatalog": {
@@ -125,7 +125,7 @@
                 "type": "formula",
                 "formula": {
                   "type": "string",
-                  "string": "29"
+                  "string": "28"
                 }
               },
               "Platform": {
@@ -156,7 +156,7 @@
                 "type": "formula",
                 "formula": {
                   "type": "string",
-                  "string": "1.3.11"
+                  "string": "1.3.10"
                 }
               },
               "Vaveda_key": "snrcbtz",
@@ -172,7 +172,7 @@
                 "type": "formula",
                 "formula": {
                   "type": "string",
-                  "string": "1.3.11"
+                  "string": "1.3.10"
                 }
               },
               "Parent": [
@@ -183,7 +183,7 @@
                 "type": "formula",
                 "formula": {
                   "type": "string",
-                  "string": "29"
+                  "string": "28"
                 }
               },
               "Bundle Id": {
@@ -225,8 +225,8 @@
                   "LinkToPromo": "https://drive.google.com/drive/folders/1oubTDcI9bPMGCRl2PjrbeQ5pnYUNFGQ6",
                   "ProductName": "Snake Rush: Clash Battle 3D",
                   "BundleIdentifier": "com.vira.snake.battle",
-                  "Version": "1.3.11",
-                  "BundleVersionCode": 29,
+                  "Version": "1.3.10",
+                  "BundleVersionCode": 28,
                   "CompanyName": "Vira Games Inc"
                 },
                 "SDKSettings": {
@@ -476,7 +476,7 @@
               "Last edited time": {
                 "id": "Dj%3Fm",
                 "type": "last_edited_time",
-                "last_edited_time": "2026-11-30T11:13:00.000Z"
+                "last_edited_time": "2026-12-07T11:13:00.000Z"
               },
               "Project Link": {
                 "id": "DjJJ",
@@ -697,7 +697,7 @@
               },
               "Interstitial Key": "",
               "BB Game ID (iOS)": "",
-              "Team ": "AMZ Direction (Growth)",
+              "Team ": "AMZ Direction",
               "Date Art Start": {
                 "id": "Pc%5DV",
                 "type": "date",
@@ -993,7 +993,7 @@
               "Public key": [
                 {
                   "name": "AppstoreAuthenticationKey.pem",
-                  "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/adac88b0-9096-4622-92a6-2d8a9dbd2509/0a87e184-f4bf-48e2-8e23-b9687de53b33/AppstoreAuthenticationKey.pem?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB4666NYI6JQK%2F20261202%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261202T080803Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEID%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJIMEYCIQCf1nUitB7j9K0aNT7zSVR4gpK3s8A9MpT1qftJmIZtRwIhAIrubdQIYkvTp1Qv1QesoHS1ItZ1D7KiDx%2FFJjVeZ4%2BZKv8DCEgQABoMNjM3NDIzMTgzODA1Igxpf%2FsylsTortYrhRMq3AO2AEKDamyG4WFn%2FqnPV2TQ5E1jTZdCF9GKtRn%2BRAsv%2BGRDFyVDI%2BlU4DrTjXat2xI9Q2WJsm2FRoTCJFALd8AW4vhzqQqldJ0FT5aq1REHFn%2Fy%2B0Jbfdppfl6%2BhN%2F41ot57yHFSeLQoMYq5%2Bnqs1Njncfgwx7P%2FZxyoFUJzGycggMdxaAG%2Fvn0PQarMSXdovv9tQmtllw%2BHqwpNwrRPnRyKREXjsnD9JeW%2BrhW1YW9H4txKZiurNKoSD4ykEz0ErGP5xFcY7HpSK3I0986x4dvu0YAYBfzAXzE7DA7%2FBw4%2B8YdBbMOsHKXqW7Zsiuke4wYr0CEOGz%2BoyXAAzI7xACYwdyrWBN2ZZHyvD2gkdYRn4IIIR27Ee32UgCQ26xlBmjmvZr0PTSfksDi4cPvla2GUyKcMB74EY0eEJpxBGtUEBCp6DsZ40IoqnSBnQIovhBs9Hgz%2BubSBfX05yiZkRwut5BZBumyvCsHc3uWY7G6CZOqUmFBC14KaLLgxcKYYrVhyP8ezajlJPtV5yj85NbWcsJoY1PTOE06SGRfZ6vJdRyHq8umP%2BH51m0Hhzo%2FV60vUqa2iM5OycZ7FyHHTtRRBhSPEB7%2FSOuUeUwl8KA5ecWU%2BaDhqKnirO98gDC2jr%2FYBjqkAa%2FF7JcNRVBp1SuilsQCNqCvpVeH%2FmAJZSgVYqfUVsqetNHnzQ9VxIpuLNYEt5RkPBe25hfXfx3lP%2BPumGlQ7hR9uIzWWCEc5uN7MS8d4ii%2BYRB5QYQ9y7maOevryFQni52H0ANoUEMUHuqMyxKZSRx0ITLVi90QmPhcAPOmUXF41qsb9GDhbFW37%2BCEnMQyR%2FJWmkJSn%2FrQLnIiJrvdTkZpw7E3&X-Amz-Signature=f16b9f88eb5d1935c5b004278568cec71eef0e151b60b354b475ca212c8e1ff4&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject"
+                  "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/adac88b0-9096-4622-92a6-2d8a9dbd2509/0a87e184-f4bf-48e2-8e23-b9687de53b33/AppstoreAuthenticationKey.pem?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB4665CIKG4QV%2F20261207%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261207T120859Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEPr%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJGMEQCICef8Phs2oAYh3wyZXXLLVLo%2BXSIMYX418%2FN9%2FTvvXAYAiBqRURWDjktM3h45kaVvGVhGoIZLDQrmxCvK35RHvdBNCqIBAjD%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F8BEAAaDDYzNzQyMzE4MzgwNSIMh0JA%2FB2DShY9x07fKtwD%2Biuu9hfWCBYGdkRCslz%2BUfryq0o9DQDAwhwSPaTMytxBBALO%2B0WzVu6q4cUnuK99bnUvmAOumCdrLrXuoU4Rt7t9e8xNVaOSSIuNfG7W2DAE95gdcpBzGPdRLvbYsVlySOQNmHKGzNi6mzr2MVJVuCK6Z0OlDmBeZRCgD7YCXl%2Fni1YRxvouuktmzPw%2BTs3DIwOV78zXJQlOGLUPcO5CGO27TppBf9hWkyXAi%2F%2FnpOliIcTsr0AQl55OwZvYPZldaRmaBySXyaq1zBEPE6dd34%2BU6PNIZvqF66Bz8ONHBHYobPKxNsvsQqw72VQc0UDridIUbNBgjZhhNSDxPVzTKbHq72oW2cf46KErRfyDEJv71vrGGRYE%2FqKocgM%2FZFOiAeX6DJN3QPkMi%2FQBxISdh2x1ynAg4sEjpX3iRp8xV6IxojLyBygtdLRrff1R0FfJ035LOkTndyuH05tOiuKGTTN5rJsVA9OLuyWXJj%2BAuxs3qBpbxhwpBpUIkFzfPdt2RxG2HUynlCiYRW3rQLmKoPiCOPfuQYG4rQaHLGRl0KYDQKi4MuFtpnGn9mK5qDigwqRyC4z%2FL13OQlGVmTaPbQ2n9sLryNae3Oc%2FjndYbclwH7THFgDNUoZP9j4wyYfa2AY6pgF95rjKZicPJ%2BNN7GVbQRWklGdwZ9QEJnJ9XhQsPDWtHTn%2FiItA%2FSAU8odNRGjbBmAheNXMY2K2GqgO%2FBx9UJqbiUtEMWlcrvkDFEntLt9UQhDEYOWyjgxvnxgoIhMW8vTnGDlF%2FDnz1FBdbJcTuGG5nGVOKWsDRTeRsL4WrIjVc0%2FhLiZZbsBqWrtR1L7tFOj6Pd7v8svsAI6TOmPg%2BrVnwCvufmhx&X-Amz-Signature=33bf01a7889386f9913e531d39ce39251f6fd83651152197f5ee531a3b861598&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject"
                 }
               ],
               "Quarter": "Q4_26",
@@ -1449,7 +1449,7 @@
               "Need a new Video?": false
             },
             "created_time": "2026-10-27T12:46:00.000Z",
-            "last_edited_time": "2026-11-30T11:13:00.000Z",
+            "last_edited_time": "2026-12-07T11:13:00.000Z",
             "url": "https://app.notion.com/p/snrcbtz-Snake-Rush-Clash-Battle-3D-TV-7799748bc8c2828faf5a81b7187f2b21"
           },
           "Page_e289748b-c8c2-827b-8e1c-011a5cae2807": {
@@ -1475,7 +1475,7 @@
               "Dev Unique Days": {
                 "id": "%3ArkJ",
                 "type": "number",
-                "number": null
+                "number": 0.3
               },
               "Installs US": {
                 "id": "%3Au%7BN",
@@ -1499,7 +1499,7 @@
                 "type": "formula",
                 "formula": {
                   "type": "number",
-                  "number": null
+                  "number": 1
                 }
               },
               "ASIN": "B0FH9Z1B91",
@@ -1508,7 +1508,7 @@
                 "type": "formula",
                 "formula": {
                   "type": "string",
-                  "string": "⚠️ ViraToolKit version\n⚠️ Date Team Start\n⚠️ Date Team Finish"
+                  "string": ""
                 }
               },
               "New promo link": {
@@ -1524,7 +1524,7 @@
               "Art Unique Days": {
                 "id": "%3EAsC",
                 "type": "number",
-                "number": 0.5
+                "number": null
               },
               "Clone": null,
               "Days in Dev -> Release (Notion)": {
@@ -1560,14 +1560,21 @@
                 "url": "https://hq1.appsflyer.com/unified-ltv/dashboard#appIds=com.vira.snake.battle"
               },
               "Long Description": "",
-              "QA Task Status": "",
+              "QA Task Status": {
+                "type": "status",
+                "status": {
+                  "id": "XyqL",
+                  "name": "Waiting test",
+                  "color": "purple"
+                }
+              },
               "BB SDK Key (Android)": "",
               "Days in Dev -> Release": {
                 "id": "%40gmG",
                 "type": "formula",
                 "formula": {
                   "type": "number",
-                  "number": null
+                  "number": 4
                 }
               },
               "Icon Promo Request": false,
@@ -1612,7 +1619,7 @@
                 "type": "formula",
                 "formula": {
                   "type": "number",
-                  "number": null
+                  "number": 0
                 }
               },
               "Sum SP": "",
@@ -1654,9 +1661,9 @@
                 "id": "DYYJ",
                 "type": "status",
                 "status": {
-                  "id": "5b34ebb7-5193-48a8-914d-34edd1e9868b",
-                  "name": "BACKLOG",
-                  "color": "gray"
+                  "id": "wJo?",
+                  "name": "QA",
+                  "color": "blue"
                 }
               },
               "Date Development Status Set": {
@@ -1667,12 +1674,16 @@
               "Date Dev Start": {
                 "id": "Data",
                 "type": "date",
-                "date": null
+                "date": {
+                  "start": "2026-12-02",
+                  "end": null,
+                  "time_zone": null
+                }
               },
               "Last edited time": {
                 "id": "Dj%3Fm",
                 "type": "last_edited_time",
-                "last_edited_time": "2026-12-02T07:55:00.000Z"
+                "last_edited_time": "2026-12-07T12:04:00.000Z"
               },
               "Project Link": {
                 "id": "DjJJ",
@@ -1707,7 +1718,7 @@
               "Days Off Dev Release": {
                 "id": "F%3D%5DY",
                 "type": "number",
-                "number": null
+                "number": 0
               },
               "GD": {
                 "id": "FHAP",
@@ -1737,7 +1748,10 @@
                 "type": "url",
                 "url": null
               },
-              "QA Task File": "",
+              "QA Task File": {
+                "type": "files",
+                "files": []
+              },
               "Task from Growth": [],
               "ASO Name & Description": null,
               "External\\internal": "",
@@ -1771,7 +1785,7 @@
               "Days Off Dev": {
                 "id": "Ia%5BC",
                 "type": "number",
-                "number": null
+                "number": 0
               },
               "CreateTKSettings": null,
               "Subscription JSON": [],
@@ -1890,7 +1904,7 @@
               },
               "Interstitial Key": "",
               "BB Game ID (iOS)": "",
-              "Team ": "AMZ Direction (Growth)",
+              "Team ": "AMZ Direction",
               "Date Art Start": {
                 "id": "Pc%5DV",
                 "type": "date",
@@ -1913,13 +1927,15 @@
                 "type": "url",
                 "url": null
               },
-              "Version": "1.3.11",
+              "Version": "1.3.10",
               "Show": {
                 "id": "RfDI",
                 "type": "number",
                 "number": null
               },
-              "QA | Tasks": [],
+              "QA | Tasks": [
+                "42a9748b-c8c2-81de-83c8-e7acf2c34242"
+              ],
               "Fullsreen Banner Promo Request": false,
               "📽️ Creatives Team Tasks": [
                 "3299748b-c8c2-81e2-8449-dff2e82b6a11"
@@ -1946,7 +1962,7 @@
                 "type": "url",
                 "url": null
               },
-              "Bundle Version": "29",
+              "Bundle Version": "28",
               "Days for Art (Notion)": {
                 "id": "T%3Edc",
                 "type": "formula",
@@ -2016,16 +2032,16 @@
                 "type": "number",
                 "number": null
               },
-              "Task Create Info": "",
+              "Task Create Info": "✅ QA Task - Successfully Created!",
               "GDD Doc": "Snake Clash",
-              "Status Log": "2026-12-02 BACKLOG",
+              "Status Log": "2026-12-02 BACKLOG\n2026-12-07 QA",
               "Full Pack Amz": null,
               "Missing Info for QA Task": {
                 "id": "ZSo%3D",
                 "type": "formula",
                 "formula": {
                   "type": "string",
-                  "string": "⚠️ ViraToolKit version\n⚠️ Date Team Start\n⚠️ Date Team Finish\n⚠️ Quarter"
+                  "string": ""
                 }
               },
               "[Screenshots]": null,
@@ -2039,7 +2055,11 @@
               "Date Team Finish": {
                 "id": "%5B%5E%3AX",
                 "type": "date",
-                "date": null
+                "date": {
+                  "start": "2026-12-02",
+                  "end": null,
+                  "time_zone": null
+                }
               },
               "IPM STATIC": {
                 "id": "%5Bagu",
@@ -2052,7 +2072,7 @@
                 "type": "formula",
                 "formula": {
                   "type": "number",
-                  "number": null
+                  "number": 4
                 }
               },
               "Groups": [],
@@ -2168,10 +2188,10 @@
               "Public key": [
                 {
                   "name": "AppstoreAuthenticationKey.pem",
-                  "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/adac88b0-9096-4622-92a6-2d8a9dbd2509/0a87e184-f4bf-48e2-8e23-b9687de53b33/AppstoreAuthenticationKey.pem?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466SNB4QC75%2F20261202%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261202T080803Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEID%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIENvtFDYHOX%2BbVgVS1cuM1ZvL2D%2BnDWYUiJWZydy8hweAiEAuC2rOb4UnVzJ6DNb4H4BU71yCNnC04TbwTfT9w9Rm90q%2FwMISBAAGgw2Mzc0MjMxODM4MDUiDJTrOkoroJkbfQhUqyrcAyvWwWYUHjAgiRY4KHNIOn%2B3UYZoM3AUgE8ZrpXP3qKuJg3HIjIBTbQIxEFFHU2mNsx02EPe8%2FwQONBoVpOZ9WgFOGxWQlKhJVUd3ixmN2l7hR1VIH%2B6jbs4tw5mADsQeN3F1FkbIPr0qFZtgEV6dpJK1woE2FPqY%2BMM%2FgyjrIggFKwNv9cye2Ilo%2FrmxEX%2FryEIkTcXOGXS50g0RKuhcyXGAszBp0LoRO6S34ihEYXt9lvch2o0vLwtsx1pP5oxsAYv63f%2Fr%2BEI%2BIeKzmslxJPqc5vAFwwggCxitObt9gBebNsotIcwKIJuPOeDHMazfmB9QEib2syNiyfXd87fVpX9Rht3nk1NnV82VqSgwbbqcCUfEGty7mEanfRZ1L0PLx7BbTMsTv0fvqYluNso2u2QIJ87s6eHOuoliMF1GnAqYphGzVoDfqLiiQ3vHAVNhaei9A7zdtf0rwk8bFm%2FfOUIEl9uKzfkOHDJxIpGKV1BCk6KUfPG3htbWMCrbBESX3e2Z3R09cykZgURB4aLp%2BnHeNMBYnVvJgKVS9TyskY5JIHjp16HaOiBfS5R%2FWZ5INEse%2BK5HaD1tY9OILiH%2Bre2zVcGZ4w1qgVnHfktVyzCfTRQXKszKex4Iu%2FFMLCOv9gGOqUBW9k4hxwUOH%2F7jUkfVvAZFCuOajjKqUOGny6T1A5X393StqlRO4GEUXMhrnHN5ZmqtjUFBNy6h3xmGod72uqO7IegS9j1%2BJYo1czWXf%2Fy5o1Okuz3BZ1y8AdX7OywawFqZMz7Usst29NvuC4KPg1%2BdBm%2FJ5LLiLVDQrztCoPWBTF7FG0zp0n5YIOQSFJDdZCROuteAvAtx1nb%2F2hMliK0BxF1tJxe&X-Amz-Signature=9774f1721863cac1f733668163ed910125b07ba1a466c392b1dfc1106f97d255&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject"
+                  "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/adac88b0-9096-4622-92a6-2d8a9dbd2509/0a87e184-f4bf-48e2-8e23-b9687de53b33/AppstoreAuthenticationKey.pem?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466Y2QPJIHP%2F20261207%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261207T120858Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEPz%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJGMEQCIFY1SRUXtuvhnnD5uOGP0CCi1FYS2rLVPakkMJhF38RlAiAyvieVEPrOGOss4TqlypAfsW3kTBwxKan1xplbvHoiwyqIBAjF%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F8BEAAaDDYzNzQyMzE4MzgwNSIMbrq3OMhCLdxDPtRWKtwDkQ7LvouYqTEdZjQghrmczjzZMkYTGe2%2BPYP5SrmMnKHUuX%2Bk7nnRAC38lIfKLXdJLRf6UfrgRteOY7FMQbpoi2pBKstQfUovpNk1ORsTmsx87D3SvKUe9%2BjKwF7tnOICElL2EzhCyXsj9G51hhrsivUPPxLTaVoifj6MUBZUvehMWuA9vC8SbmOgN4H%2Bv2430yKiDH5KaFSYHRA4xOx5rzMWblyLJ6ypcmRVgZLnELeOig5XTl3YTWYYhxTe76AAkKS50%2FNa1W%2FjHkO6Z%2F1Nv%2ByTs0FuJBQMuv3N030L2PoijzjLsK%2B48oVhfTqd6l64nLFm7eZ5W7KJliQPXHlxUMM%2B4VajcxyY4V746e7rFzxYFS9OkQRHVQdjcw7TGXI%2BPgj%2BMoJgKxjh4PHqC35DkGvsYdKHhMZrTu1bk94SgWJKy6wyZnEBazt%2FhVx%2B%2BTYZgBQ88XiIZsX9b2Ydi%2B6ti%2B06GDkFBEDebq0aFhkY7x%2BymEv0qkUzzGmNRcDKliU%2FjSfZ6syio9l0Yow16Uc0jwA71CA1ZYn399MhRhs7b%2BvMjxQTGV2OJBtVUkfmAllJY16kIHJOt%2B%2B9%2FOogTgPPDGX2QdtrZ8D3CRJhgfTSHGFB8o3aNCJ9EJUfifowjcLa2AY6pgF2HIc8M3lOdWH46H8TYo1U%2FUItreKzSA3MlF9k0OXSlLRZSpHAutf0K%2BLgzc3E83FictMT7zGRJMYCQMcf4x9C6Y4gNoquhPBq63uQ%2BLNHmWvR%2FLRbEyxMlwjroSJQSVAtW2O3KnjpMbvtS%2FR8iMr8l%2FGUInwHR9njiK0gz4BP37Aiv4W7SOpWO3WbxBlgQweGq%2F1QxJ5B8lewqqlQDp%2BC9tAHlzI%2B&X-Amz-Signature=580e96104c26bd3338800915d1893be746a31e90c70f9f87eae757e124c32cf5&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject"
                 }
               ],
-              "Quarter": "",
+              "Quarter": "Q4_26",
               "Create AF & Vaveda Pages": null,
               "Collect Status": "",
               "LTV_180_WW": {
@@ -2239,7 +2259,7 @@
                 "number": null
               },
               "Vaveda_secret": "E7vz2rUbyWqPmlyoiSwUwD2YNmX7jC8s",
-              "ViraToolKit version": "",
+              "ViraToolKit version": "2.1.3",
               "Priority": "",
               "App ID(iOS)": "",
               "Int&Port Epics": [],
@@ -2275,7 +2295,11 @@
               "Date Dev Finish": {
                 "id": "o%3B%3EM",
                 "type": "date",
-                "date": null
+                "date": {
+                  "start": "2026-12-02",
+                  "end": null,
+                  "time_zone": null
+                }
               },
               "AF Key": "c5Lyueqt3HREQyHzEAiE9M",
               "Goals": "",
@@ -2285,7 +2309,22 @@
                 "number": null
               },
               "Firebase JSON": [],
-              "QA": "",
+              "QA": {
+                "type": "people",
+                "people": [
+                  {
+                    "object": "user",
+                    "id": "b88c594a-289f-42a7-9488-02f373fce103",
+                    "name": "Lizaveta Potsiah",
+                    "avatar_url": "https://s3-us-west-2.amazonaws.com/public.notion-static.com/08b30f3f-c4a5-41a9-926a-158657e9a8b6/IMG_20260129_104151.jpg",
+                    "type": "person",
+                    "person": {
+                      "email": "lizaveta.potsiah@vira.games",
+                      "email_verified": true
+                    }
+                  }
+                ]
+              },
               "Hypothesys": [],
               "AMZ appId": "",
               "Opt-In": {
@@ -2331,7 +2370,11 @@
               "Date Team Start": {
                 "id": "rKeG",
                 "type": "date",
-                "date": null
+                "date": {
+                  "start": "2026-12-02",
+                  "end": null,
+                  "time_zone": null
+                }
               },
               "Created by": {
                 "id": "r%5BBI",
@@ -2391,7 +2434,7 @@
                 "id": "wQFr",
                 "type": "date",
                 "date": {
-                  "start": "2026-12-02",
+                  "start": "2026-12-07",
                   "end": null,
                   "time_zone": null
                 }
@@ -2449,7 +2492,10 @@
                 "type": "people",
                 "people": []
               },
-              "Testing Start Date Rollup": "",
+              "Testing Start Date Rollup": {
+                "type": "date",
+                "date": null
+              },
               " GA Secret Key": "",
               "Collect Period": "",
               "Task Tracker Link": {
@@ -2507,7 +2553,7 @@
               "Days Off Dev Work": {
                 "id": "%7Dcb%5B",
                 "type": "number",
-                "number": null
+                "number": 0
               },
               "Sub-item": [],
               "Date Art Finish": {
@@ -2538,7 +2584,7 @@
                 }
               },
               "BALANCE": "",
-              "Description for QA": "1.3.11.1 - as is (33%)",
+              "Description for QA": "1.3.10.1 - as is (33%)",
               "Prod Approved": false,
               "Static Banner Promo Request": false,
               "IPM": {
@@ -2549,7 +2595,11 @@
               "Sent To QA": {
                 "id": "~sjG",
                 "type": "date",
-                "date": null
+                "date": {
+                  "start": "2026-12-07",
+                  "end": null,
+                  "time_zone": null
+                }
               },
               "Promo info checking": {
                 "id": "~wLr",
@@ -2587,7 +2637,7 @@
               "Need a new Video?": false
             },
             "created_time": "2026-12-02T07:41:00.000Z",
-            "last_edited_time": "2026-12-02T07:55:00.000Z",
+            "last_edited_time": "2026-12-07T12:04:00.000Z",
             "url": "https://app.notion.com/p/snrcbtz-Snake-Rush-Clash-Battle-3D-TV-e289748bc8c2827b8e1c011a5cae2807"
           }
         }
